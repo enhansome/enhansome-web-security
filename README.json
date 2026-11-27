@@ -21,7 +21,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -165,7 +165,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -211,7 +211,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -257,7 +257,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -292,11 +292,11 @@
                 "id": 538746,
                 "language": "Ruby",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T18:22:40Z",
-                "open_issues": 872,
+                "last_commit": "2026-11-27T16:40:56Z",
+                "open_issues": 881,
                 "owner": "ruby",
                 "repo": "ruby",
-                "stars": 23869,
+                "stars": 23867,
                 "topics": [
                   "c",
                   "jit",
@@ -333,7 +333,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -379,7 +379,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -453,7 +453,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -499,7 +499,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -545,7 +545,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -591,7 +591,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -637,7 +637,7 @@
                 "open_issues": 41,
                 "owner": "swisskyrepo",
                 "repo": "PayloadsAllTheThings",
-                "stars": 82976,
+                "stars": 83001,
                 "topics": [
                   "bounty",
                   "bugbounty",
@@ -927,7 +927,7 @@
                 "open_issues": 0,
                 "owner": "tunz",
                 "repo": "js-vuln-db",
-                "stars": 2322,
+                "stars": 2321,
                 "topics": [
                   "cve",
                   "javascript",
@@ -952,7 +952,7 @@
                 "open_issues": 0,
                 "owner": "Metnew",
                 "repo": "uxss-db",
-                "stars": 706,
+                "stars": 705,
                 "topics": [
                   "browser",
                   "cve",
@@ -989,11 +989,11 @@
                 "id": 66474729,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T14:37:15Z",
-                "open_issues": 456,
+                "last_commit": "2026-11-27T13:09:17Z",
+                "open_issues": 464,
                 "owner": "prowler-cloud",
                 "repo": "prowler",
-                "stars": 15336,
+                "stars": 15339,
                 "topics": [
                   "aws",
                   "azure",
@@ -1086,11 +1086,11 @@
                 "id": 32572504,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T11:22:25Z",
+                "last_commit": "2026-11-27T15:56:44Z",
                 "open_issues": 0,
                 "owner": "commixproject",
                 "repo": "commix",
-                "stars": 5917,
+                "stars": 5916,
                 "topics": [
                   "bugbounty",
                   "command-injection",
@@ -1128,10 +1128,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-04-13T19:43:06Z",
-                    "open_issues": 422,
+                    "open_issues": 423,
                     "owner": "smicallef",
                     "repo": "spiderfoot",
-                    "stars": 24999,
+                    "stars": 25016,
                     "topics": [
                       "attacksurface",
                       "cti",
@@ -1172,7 +1172,7 @@
                     "open_issues": 62,
                     "owner": "s0md3v",
                     "repo": "Photon",
-                    "stars": 13426,
+                    "stars": 13430,
                     "topics": [
                       "crawler",
                       "information-gathering",
@@ -1199,7 +1199,7 @@
                     "open_issues": 74,
                     "owner": "michenriksen",
                     "repo": "gitrob",
-                    "stars": 6195,
+                    "stars": 6194,
                     "topics": [
                       "github-api",
                       "golang",
@@ -1283,7 +1283,7 @@
                     "open_issues": 26,
                     "owner": "ElevenPaths",
                     "repo": "FOCA",
-                    "stars": 3677,
+                    "stars": 3679,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:59.091Z"
@@ -1304,7 +1304,7 @@
                     "open_issues": 5,
                     "owner": "evilsocket",
                     "repo": "xray",
-                    "stars": 2344,
+                    "stars": 2345,
                     "topics": [
                       "intelligence",
                       "mapping",
@@ -1385,7 +1385,7 @@
                     "open_issues": 28,
                     "owner": "vaguileradiaz",
                     "repo": "tinfoleak",
-                    "stars": 1988,
+                    "stars": 1989,
                     "topics": [
                       "intelligence",
                       "osint",
@@ -1412,7 +1412,7 @@
                     "open_issues": 3,
                     "owner": "0x09AL",
                     "repo": "raven",
-                    "stars": 801,
+                    "stars": 800,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:59.091Z"
@@ -1493,7 +1493,7 @@
                     "open_issues": 254,
                     "owner": "aboul3la",
                     "repo": "Sublist3r",
-                    "stars": 11102,
+                    "stars": 11103,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:59.091Z"
@@ -1718,7 +1718,7 @@
                 "open_issues": 117,
                 "owner": "xmendez",
                 "repo": "wfuzz",
-                "stars": 6609,
+                "stars": 6610,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:59.091Z"
@@ -1940,11 +1940,11 @@
                 "id": 252813491,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-26T17:32:09Z",
-                "open_issues": 82,
+                "last_commit": "2026-11-26T21:14:17Z",
+                "open_issues": 86,
                 "owner": "projectdiscovery",
                 "repo": "nuclei",
-                "stars": 33326,
+                "stars": 33371,
                 "topics": [
                   "attack-surface",
                   "cve-scanner",
@@ -1973,11 +1973,11 @@
                 "id": 4994614,
                 "language": "Ruby",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T10:43:02Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-27T10:42:57Z",
+                "open_issues": 6,
                 "owner": "wpscanteam",
                 "repo": "wpscan",
-                "stars": 9870,
+                "stars": 9871,
                 "topics": [
                   "hacking-tool",
                   "scan",
@@ -2004,7 +2004,7 @@
                 "language": "Go",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T08:49:30Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "vigolium",
                 "repo": "vigolium",
                 "stars": 1160,
@@ -2053,7 +2053,7 @@
                 "id": 957674402,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T09:50:31Z",
+                "last_commit": "2026-11-27T08:43:11Z",
                 "open_issues": 0,
                 "owner": "clickswave",
                 "repo": "crossfyre-toolchain",
@@ -2216,7 +2216,7 @@
                 "open_issues": 66,
                 "owner": "flipkart-incubator",
                 "repo": "Astra",
-                "stars": 2677,
+                "stars": 2675,
                 "topics": [
                   "ci-cd",
                   "owasp",
@@ -2244,11 +2244,11 @@
                 "id": 136580263,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T05:24:21Z",
+                "last_commit": "2026-11-27T14:35:48Z",
                 "open_issues": 15,
                 "owner": "0xInfection",
                 "repo": "TIDoS-Framework",
-                "stars": 1872,
+                "stars": 1871,
                 "topics": [
                   "enumeration",
                   "exploitation",
@@ -2283,7 +2283,7 @@
                 "open_issues": 6,
                 "owner": "ASCIT31",
                 "repo": "Dark-Moon",
-                "stars": 1312,
+                "stars": 1318,
                 "topics": [
                   "active-directory",
                   "ai-penetration-testing",
@@ -2346,7 +2346,7 @@
                 "open_issues": 8,
                 "owner": "FrancescoStabile",
                 "repo": "numasec",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "ai-agent",
                   "ai-security",
@@ -2431,7 +2431,7 @@
                     "open_issues": 93,
                     "owner": "s0md3v",
                     "repo": "XSStrike",
-                    "stars": 15289,
+                    "stars": 15292,
                     "topics": [
                       "waf-detection",
                       "xss",
@@ -2457,11 +2457,11 @@
                     "id": 2833881,
                     "language": "JavaScript",
                     "license": null,
-                    "last_commit": "2026-11-26T13:05:24Z",
+                    "last_commit": "2026-11-27T13:05:12Z",
                     "open_issues": 44,
                     "owner": "beefproject",
                     "repo": "beef",
-                    "stars": 11102,
+                    "stars": 11103,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:59.091Z"
@@ -2540,7 +2540,7 @@
                     "open_issues": 14,
                     "owner": "sqlmapproject",
                     "repo": "sqlmap",
-                    "stars": 39055,
+                    "stars": 39063,
                     "topics": [
                       "api-security",
                       "appsec",
@@ -2584,7 +2584,7 @@
                     "open_issues": 46,
                     "owner": "epinna",
                     "repo": "tplmap",
-                    "stars": 4221,
+                    "stars": 4220,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:59.091Z"
@@ -2645,7 +2645,7 @@
                     "open_issues": 0,
                     "owner": "0xInfection",
                     "repo": "XSRFProbe",
-                    "stars": 1312,
+                    "stars": 1314,
                     "topics": [
                       "audit",
                       "crafted-tokens",
@@ -2687,10 +2687,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-25T04:13:57Z",
-                "open_issues": 560,
+                "open_issues": 562,
                 "owner": "gitleaks",
                 "repo": "gitleaks",
-                "stars": 31366,
+                "stars": 31390,
                 "topics": [
                   "ai-powered",
                   "ci-cd",
@@ -2732,7 +2732,7 @@
                 "open_issues": 53,
                 "owner": "GerbenJavado",
                 "repo": "LinkFinder",
-                "stars": 4482,
+                "stars": 4483,
                 "topics": [
                   "endpoints",
                   "infosec"
@@ -2847,7 +2847,7 @@
                 "open_issues": 11,
                 "owner": "kost",
                 "repo": "dvcs-ripper",
-                "stars": 1789,
+                "stars": 1788,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:59.091Z"
@@ -2959,7 +2959,7 @@
                 "open_issues": 0,
                 "owner": "RetireJS",
                 "repo": "retire.js",
-                "stars": 4218,
+                "stars": 4217,
                 "topics": [
                   "build-tool",
                   "chrome-extension",
@@ -3022,7 +3022,7 @@
                 "open_issues": 20,
                 "owner": "LewisArdern",
                 "repo": "bXSS",
-                "stars": 581,
+                "stars": 580,
                 "topics": [
                   "blueteam",
                   "bugbounty",
@@ -3092,7 +3092,7 @@
                 "open_issues": 0,
                 "owner": "cure53",
                 "repo": "DOMPurify",
-                "stars": 17554,
+                "stars": 17556,
                 "topics": [
                   "cross-site-scripting",
                   "dom",
@@ -3146,7 +3146,7 @@
                 "open_issues": 85,
                 "owner": "Safe3",
                 "repo": "uusec-waf",
-                "stars": 1727,
+                "stars": 1728,
                 "topics": [
                   "api-gateway",
                   "api-security",
@@ -3255,11 +3255,11 @@
                 "id": 1124476057,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:22:06Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-27T04:47:34Z",
+                "open_issues": 3,
                 "owner": "WebDecoy",
                 "repo": "FCaptcha",
-                "stars": 289,
+                "stars": 290,
                 "topics": [
                   "ai-bot-detection",
                   "anti-bot",
@@ -3338,7 +3338,7 @@
                 "id": 1170272795,
                 "language": "PHP",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-26T02:38:28Z",
+                "last_commit": "2026-11-27T17:10:07Z",
                 "open_issues": 1,
                 "owner": "WebDecoy",
                 "repo": "wordpress-plugin",
@@ -3378,10 +3378,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-23T11:00:13Z",
-                "open_issues": 569,
+                "open_issues": 571,
                 "owner": "mitmproxy",
                 "repo": "mitmproxy",
-                "stars": 47217,
+                "stars": 47232,
                 "topics": [
                   "debugging",
                   "http",
@@ -3410,7 +3410,7 @@
                 "id": 591022890,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-23T11:15:24Z",
+                "last_commit": "2026-11-27T10:23:33Z",
                 "open_issues": 5,
                 "owner": "emanuele-em",
                 "repo": "proxelar",
@@ -3458,7 +3458,7 @@
                 "open_issues": 0,
                 "owner": "tennc",
                 "repo": "webshell",
-                "stars": 10810,
+                "stars": 10809,
                 "topics": [
                   "asp",
                   "aspx",
@@ -3550,7 +3550,7 @@
                 "open_issues": 1,
                 "owner": "lukechilds",
                 "repo": "reverse-shell",
-                "stars": 2077,
+                "stars": 2078,
                 "topics": [
                   "exploit",
                   "microservice",
@@ -3667,11 +3667,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T18:21:00Z",
-                "open_issues": 800,
+                "last_commit": "2026-11-27T18:00:38Z",
+                "open_issues": 801,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25515,
+                "stars": 25519,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -3761,7 +3761,7 @@
                 "id": 594278605,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T15:19:45Z",
+                "last_commit": "2026-11-27T11:50:16Z",
                 "open_issues": 26,
                 "owner": "pionxzh",
                 "repo": "wakaru",
@@ -3811,7 +3811,7 @@
                 "open_issues": 17,
                 "owner": "nccgroup",
                 "repo": "singularity",
-                "stars": 1332,
+                "stars": 1333,
                 "topics": [
                   "attack",
                   "dns",
@@ -3838,7 +3838,7 @@
                 "open_issues": 9,
                 "owner": "brannondorsey",
                 "repo": "whonow",
-                "stars": 659,
+                "stars": 660,
                 "topics": [
                   "dns",
                   "dns-rebinding",
@@ -3931,11 +3931,11 @@
                 "id": 74962515,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T09:50:14Z",
-                "open_issues": 583,
+                "last_commit": "2026-11-27T11:26:52Z",
+                "open_issues": 585,
                 "owner": "gchq",
                 "repo": "CyberChef",
-                "stars": 36539,
+                "stars": 36577,
                 "topics": [
                   "compression",
                   "data-analysis",
@@ -4050,11 +4050,11 @@
                 "id": 24233689,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T14:52:03Z",
+                "last_commit": "2026-11-27T14:17:36Z",
                 "open_issues": 5,
                 "owner": "juice-shop",
                 "repo": "juice-shop",
-                "stars": 14557,
+                "stars": 14568,
                 "topics": [
                   "24pullrequests",
                   "application-security",
@@ -4086,8 +4086,8 @@
                 "id": 1118475908,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-23T17:00:45Z",
-                "open_issues": 17,
+                "last_commit": "2026-11-26T22:25:45Z",
+                "open_issues": 13,
                 "owner": "kOaDT",
                 "repo": "oss-oopssec-store",
                 "stars": 62,
@@ -4154,7 +4154,7 @@
                 "open_issues": 18,
                 "owner": "RhinoSecurityLabs",
                 "repo": "cloudgoat",
-                "stars": 3799,
+                "stars": 3802,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:59.091Z"
@@ -4183,7 +4183,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-17T20:19:14Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "rmusser01",
             "repo": "Infosec_Reference",
             "stars": 6046,
@@ -4227,7 +4227,7 @@
             "open_issues": 33,
             "owner": "djadmin",
             "repo": "awesome-bug-bounty",
-            "stars": 5997,
+            "stars": 6000,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:59.091Z"
@@ -4248,7 +4248,7 @@
             "open_issues": 3,
             "owner": "ngalongc",
             "repo": "bug-bounty-reference",
-            "stars": 4311,
+            "stars": 4312,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:59.091Z"
@@ -4357,7 +4357,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T18:22:54.676Z",
+    "last_updated": "2026-11-27T18:08:20.857Z",
     "original_repository_info": {
       "archived": false,
       "description": "🐶 A curated list of Web Security materials and resources.",
@@ -4366,10 +4366,10 @@
       "language": "Python",
       "license": null,
       "last_commit": "2026-11-02T14:05:42Z",
-      "open_issues": 28,
+      "open_issues": 29,
       "owner": "qazbnm456",
       "repo": "awesome-web-security",
-      "stars": 14109,
+      "stars": 14114,
       "topics": [
         "awesome",
         "awesome-list",
